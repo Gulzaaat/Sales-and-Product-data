@@ -53,3 +53,4 @@ The project is built on a diverse set of data sources (distributed across `.csv`
 * **SalesPlan.xlsx / SalesPlanNew.xlsx**: Contains strategic sales targets and quotas for the 2020 fiscal year and beyond. These files were vital for performing **Plan-vs-Actual (Variance) Analysis** using advanced DAX measures.
 
 **Author:** Gulzat Duisenbek
+**Altair Chensizbayev** — Data Analyst & Dashboard Developer
